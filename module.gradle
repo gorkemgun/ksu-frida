@@ -4,9 +4,9 @@ ext {
     moduleName = "ksufrida"
     moduleAuthor = "gorkemgun"
     moduleDescription = "Frida gadget injection module for KernelSU via Zygisk"
-    moduleVersion = "v1.9.64"
-    moduleVersionCode = 74
+    moduleVersion = "v1.9.65"
+    moduleVersionCode = 75
 
     // Frida
-    fridaVersion = "17.32.1"
+    fridaVersion = "17.32.2"
 }
