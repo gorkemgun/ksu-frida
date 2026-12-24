@@ -1,6 +1,6 @@
 {
-    "version": "v1.9.65",
-    "versionCode": 75,
-    "zipUrl": "https://github.com/gorkemgun/ksu-frida/releases/download/v1.9.65/KsuFrida-v1.9.65.zip",
+    "version": "v1.9.66",
+    "versionCode": 76,
+    "zipUrl": "https://github.com/gorkemgun/ksu-frida/releases/download/v1.9.66/KsuFrida-v1.9.66.zip",
     "changelog": "https://raw.githubusercontent.com/gorkemgun/ksu-frida/main/changelog.md"
 }
